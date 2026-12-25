@@ -1,0 +1,13 @@
+{
+  "version": "0.10",
+  "download_url": "https://github.com/vietdong/dich_update/releases/download/v0.10/DubStudio-Setup-0.10.exe",
+  "sha256": "ae658bf85dbd6fc43d1a72205e0e1b8a45b9f086161a7b25ee72684be8b1f726",
+  "size_bytes": 691126697,
+  "released_at": "2026-12-25T08:39:45Z",
+  "notes": [
+    "Tích hợp tự động kiểm tra và cập nhật phần mềm ngay trong Cài đặt → Phiên bản (xác thực SHA-256, cài đè gọn không cần cài lại 8,8 GB AI).",
+    "Thêm chỉ số NVENC trực tiếp lên thanh thông số máy trên header cả 4 tab (SRT, Dịch, TTS, Render).",
+    "Chuẩn hóa trộn âm mặc định thoại gốc nhỏ êm (-24 dB) & siết đỉnh -1 dBTP sạch trên loa điện thoại.",
+    "Triệt tiêu lỗi ghi clip TTS trùng hash (WinError 32) và lỗi EMPTY_CLIP (tự đọc lại riêng câu ngắn / bỏ qua câu chỉ có dấu câu), giữ nguyên dấu tích khi tạm dừng, tự nối bước xuyên suốt mọi tab và tự chia nhỏ lô dịch lỗi."
+  ]
+}
